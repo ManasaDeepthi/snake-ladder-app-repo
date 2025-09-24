@@ -1,0 +1,17 @@
+﻿•	File Input:
+Reads the board configuration from board.json and player moves from plays.txt.
+These files can be specified as command-line arguments or default to the current directory.
+•	Board Representation:
+The Board class holds dictionaries for ladders and snakes, mapping start positions to end positions.
+It can load its configuration from a JSON file.
+•	Player and Moves:
+Each player is represented by the Player class, which tracks their name and position.
+The PlayerPlaySequence class holds a player's name and a list of dice rolls parsed from the input file.
+•	Game Logic:
+The Game class manages the list of players, their play sequences, and the main game loop.
+Players take turns rolling dice, moving, and interacting with ladders and snakes.
+The game ends when a player reaches position 100 or all moves are exhausted.
+•	Self-Test Mode:
+If run with the test argument, the program runs a built-in self-test using a hardcoded board and play sequences.
+•	Error Handling:
+The program checks for missing or invalid input files and handles JSON parsing errors gracefull

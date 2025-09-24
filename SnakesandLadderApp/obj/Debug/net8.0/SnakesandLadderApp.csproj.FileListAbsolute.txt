@@ -1,0 +1,14 @@
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\bin\Debug\net8.0\SnakesandLadderApp.exe
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\bin\Debug\net8.0\SnakesandLadderApp.deps.json
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\bin\Debug\net8.0\SnakesandLadderApp.runtimeconfig.json
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\bin\Debug\net8.0\SnakesandLadderApp.dll
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\bin\Debug\net8.0\SnakesandLadderApp.pdb
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\obj\Debug\net8.0\SnakesandLadderApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\obj\Debug\net8.0\SnakesandLadderApp.AssemblyInfoInputs.cache
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\obj\Debug\net8.0\SnakesandLadderApp.AssemblyInfo.cs
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\obj\Debug\net8.0\SnakesandLadderApp.csproj.CoreCompileInputs.cache
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\obj\Debug\net8.0\SnakesandLadderApp.dll
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\obj\Debug\net8.0\refint\SnakesandLadderApp.dll
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\obj\Debug\net8.0\SnakesandLadderApp.pdb
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\obj\Debug\net8.0\SnakesandLadderApp.genruntimeconfig.cache
+C:\Users\Abdul.Raheem\source\repos\SnakesandLadderApp\obj\Debug\net8.0\ref\SnakesandLadderApp.dll
